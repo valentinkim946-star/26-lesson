@@ -1,0 +1,113 @@
+.Services{
+    li{
+        list-style: none;
+    }
+}
+
+.varem {
+    li{
+            list-style: none;
+    }
+}
+
+nav{
+    margin: 0 auto;
+}
+
+.cantenir{
+    margin: 0 auto;
+    width: 1440px;
+    height: 801px;
+}
+
+.farm{
+    list-style: none;
+}
+
+.farm2{
+    list-style: none;
+}
+
+.Services a{
+    text-decoration: none;
+}
+
+.varem a{
+    text-decoration: none;
+}
+
+.Services{
+    display: flex;
+}
+
+.varem{
+    display: flex;
+}
+
+.viewport{
+    display: flex;
+}
+
+.farm{
+    z-index: 15;
+}
+
+.charset{
+    display: flex;
+}
+
+.logo li {
+    padding-left: px;
+}
+
+.Services li a{
+    color: #121212;
+}
+
+.button3{
+    background-color: #DBEDFB;
+    color: #528EAA;
+    font-size: 16px;
+}
+
+.Services{
+    gap: 40px;
+}
+
+.varem li a{
+        color:#FFFFFF;
+}
+
+.varem{
+    padding-left: 200px;
+    gap: 59px;
+}
+
+// .fsal{
+//     background-color: #80C1EF;
+//     width: 558px;
+//     height: 801px;
+//     position: relative;
+//     left: calc(1440px - 706px);
+    
+// }
+
+.gerg{
+    width: 1000px;
+    height: 1000px;
+    background-color: #80C1EF;
+    border-radius: 30%;
+    position: relative;
+    left: 600px;
+    bottom: 500px;
+    z-index: 10;
+}
+
+.button3{
+    font-size: 16px;
+    color: #528EAA;
+    background-color: #DBEDFB;
+    border-radius: 10px;
+    padding: 12px 21px;
+    padding: ;
+}
